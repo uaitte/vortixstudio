@@ -1,6 +1,7 @@
-index.html
-
-@@ -5,6 +5,11 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Vortix — Sites, web apps e aplicativos sob medida</title>
 <meta name="claude:search" content="Site da Vortix, estúdio que cria sites, web apps, aplicativos e sistemas sob medida para pequenos negócios. Tem um hexágono gigante com um V que segue o mouse, seções de serviços, sistemas, diferenciais, sobre, perguntas frequentes, termos de uso, política de privacidade, cookies e contato por WhatsApp. Visual escuro azul-marinho com roxo e ciano imitando um editor de código como o VS Code, com abas de arquivos, barra lateral e barra de status.">
@@ -12,9 +13,108 @@ index.html
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-
-
-@@ -113,13 +118,15 @@ body{padding-left:48px}
+:root{--bg:#f4f5fb;--bg2:#fff;--text:#12152a;--muted:#5a5f80;--line:#dde0f0;--vio:#6d68f0;--cy:#0891b2;--hexbg:#eceefa;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b0e1a;--bg2:#121629;--text:#f2f3ff;--muted:#8a8fb0;--line:#22284a;--vio:#8b87ff;--cy:#22d3ee;--hexbg:#131730;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b0e1a;--bg2:#121629;--text:#f2f3ff;--muted:#8a8fb0;--line:#22284a;--vio:#8b87ff;--cy:#22d3ee;--hexbg:#131730;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px))}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Poppins,system-ui,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--cy);outline-offset:3px;border-radius:6px}
+.w{max-width:1120px;margin:0 auto;padding:0 22px}
+.mono{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace;color:var(--muted);font-size:14px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:21px;letter-spacing:-.5px}
+nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-size:14px;color:var(--muted)}
+nav ul a:hover{color:var(--text)}
+.btn{display:inline-block;background:var(--vio);color:#fff;padding:14px 26px;border-radius:999px;font-weight:600}
+.btn.o{background:none;border:1.5px solid var(--line);color:var(--text)}
+.btn:hover{filter:brightness(1.1)}
+h1{font-size:clamp(38px,6.4vw,72px);line-height:1.02;letter-spacing:-2px;margin:14px 0 22px;font-weight:800}
+h1 span,h2 span{color:var(--cy)}
+h2{font-size:clamp(28px,4.2vw,44px);line-height:1.1;letter-spacing:-1px;margin:10px 0 16px;font-weight:800}
+p.lead{color:var(--muted);font-size:18px;max-width:34em}
+section{padding:90px 0}
+.hero{padding:70px 0 40px}
+.hero .w{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.stage{perspective:900px;display:grid;place-items:center}
+#hex{width:100%;max-width:440px;transition:transform .25s ease-out}
+#hex .v{transition:transform .15s ease-out}
+.hint{text-align:center;margin-top:6px}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);margin-top:40px}
+.svc article{padding:32px 28px 32px 0;border-right:1px solid var(--line)}
+.svc article+article{padding-left:28px}.svc article:last-child{border-right:0}
+.svc h3{font-size:22px;margin:14px 0 8px}
+.svc p{color:var(--muted);margin:0 0 16px}
+.alt{background:var(--bg2);border-block:1px solid var(--line)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+ul.chk{list-style:none;padding:0;margin:22px 0 30px}
+ul.chk li{padding:8px 0 8px 30px;position:relative;border-bottom:1px dashed var(--line)}
+ul.chk li::before{content:"";position:absolute;left:4px;top:17px;width:10px;height:10px;border:2.5px solid var(--cy);border-top:0;border-left:0;transform:rotate(45deg) translate(-2px,-4px)}
+.panel{background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:20px}
+.ph{display:flex;justify-content:space-between;font-size:12px;margin-bottom:16px}
+.ph b{color:var(--cy);font-weight:500}
+.kp{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.kp div{background:var(--bg2);border-radius:12px;padding:12px;font-size:12px;color:var(--muted)}
+.kp strong{display:block;font-size:24px;color:var(--text)}
+.bars{display:flex;align-items:flex-end;gap:8px;height:120px;margin-top:16px}
+.bars i{flex:1;background:var(--vio);border-radius:6px 6px 2px 2px;opacity:.85}
+.bars i:nth-child(6){background:var(--cy);opacity:1}
+.big{font-size:clamp(28px,4.6vw,52px);font-weight:800;line-height:1.1;letter-spacing:-1.5px;max-width:20em}
+.big span{color:var(--muted)}
+.dif{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:46px}
+.dif h3{margin:0 0 6px;font-size:18px}.dif p{margin:0;color:var(--muted)}
+.dif div{border-left:3px solid var(--vio);padding-left:18px}
+details{border-bottom:1px solid var(--line);padding:20px 0}
+summary{cursor:pointer;font-weight:600;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:20px}
+summary::after{content:"+";color:var(--cy);font-size:24px;line-height:1}
+details[open] summary::after{content:"−"}
+details p{color:var(--muted);margin:10px 0 0}
+.final{text-align:center}
+.final h2{max-width:16em;margin-inline:auto}
+footer{border-top:1px solid var(--line);padding:50px 0 30px;font-size:14px;color:var(--muted)}
+.fg{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:30px}
+.fg b{display:block;color:var(--text);margin-bottom:10px}
+.fg a{display:block;padding:3px 0}.fg a:hover{color:var(--text)}
+.copy{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.zap{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));background:#16a34a;color:#fff;padding:14px 22px;border-radius:999px;font-weight:600;box-shadow:0 8px 24px rgba(0,0,0,.35);z-index:12}
+@media (max-width:820px){nav ul{display:none}.hero .w,.split,.dif{grid-template-columns:1fr}#hex{max-width:260px}.stage{order:-1}
+.svc{grid-template-columns:1fr}.svc article,.svc article+article{padding:26px 0;border-right:0;border-bottom:1px solid var(--line)}.fg{grid-template-columns:1fr 1fr}}
+@media (prefers-reduced-motion:reduce){#hex,#hex .v{transition:none}html{scroll-behavior:auto}}
+:root{--cm:#8a8fb8;--kw:#6d68f0;--fn:#0e7490;--chrome:#e9ebf5}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--cm:#4a4f7d;--kw:#8b87ff;--fn:#22d3ee;--chrome:#080a14}}
+:root[data-theme="dark"]{--cm:#4a4f7d;--kw:#8b87ff;--fn:#22d3ee;--chrome:#080a14}
+.mono{color:var(--cm)}.k{color:var(--kw)}.f{color:var(--fn)}
+h1 span,h2 span{color:var(--fn)}
+header{background:var(--chrome);backdrop-filter:none}
+body::before{background:var(--chrome)}
+nav{height:52px}
+nav ul{gap:0;align-self:stretch;font-family:"JetBrains Mono",monospace;font-size:13px}
+nav ul li{display:flex}
+nav ul a{display:flex;align-items:center;gap:8px;padding:0 16px;border-right:1px solid var(--line);border-top:2px solid transparent;margin-bottom:-1px}
+nav ul li:first-child a{border-left:1px solid var(--line)}
+nav ul a.on{background:var(--bg);color:var(--text);border-top-color:var(--fn)}
+nav ul a i{font-style:normal;color:var(--fn);font-size:10px;font-weight:500}
+body{padding-left:48px}
+.act{position:fixed;left:0;top:0;bottom:0;width:48px;background:var(--chrome);border-right:1px solid var(--line);z-index:9;display:flex;flex-direction:column;align-items:center;gap:20px;padding-top:calc(66px + env(safe-area-inset-top,0px));color:var(--cm)}
+.act a{border-left:2px solid transparent;padding:4px 11px}.act a:hover{color:var(--text)}
+.act svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;display:block}
+.code{color:var(--text);font-size:15px;line-height:1.9;margin-bottom:6px}
+.code b{display:inline-block;width:28px;color:var(--cm);font-weight:400}
+.code .c{color:var(--cm)}
+.panel{padding:0;overflow:hidden}.panel .ph{background:var(--chrome);padding:10px 16px;margin:0;border-bottom:1px solid var(--line)}
+.panel .kp,.panel .bars{margin:16px}
+.cur{display:inline-block;width:9px;height:1.15em;background:var(--fn);vertical-align:-4px;margin-left:2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.code{min-height:5.8em}.code .s,.hint .s{color:#e0a060}
+#hex,#hex .v{transition:none;overflow:visible}
+#hex .bg{stroke:var(--line)}
+#hex .eye{transform-box:fill-box;transform-origin:center;animation:pisca 6s infinite}
+@keyframes pisca{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.12)}}
 .hint{font-size:13px;margin-top:14px;border:1px solid var(--line);border-radius:999px;padding:5px 16px;background:var(--chrome)}
 @media (prefers-reduced-motion:reduce){#hex .eye{animation:none}}
 @media (max-width:820px){.act{display:none}body{padding-left:0}}
@@ -26,13 +126,149 @@ index.html
 <div class="act"><a href="#inicio" aria-label="Início"><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg></a><a href="#servicos" aria-label="Serviços"><svg viewBox="0 0 24 24"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg></a><a href="#contato" aria-label="Contato"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg></a></div>
 <header><div class="w"><nav>
 <a href="#inicio" class="logo"><svg width="34" height="34" viewBox="200 170 624 704" aria-hidden="true"><path d="M512 220L770 370V670L512 820L252 670V370" fill="none" stroke="#8b87ff" stroke-width="56" stroke-linecap="round" stroke-linejoin="round"/><path d="M418 460L512 612L606 460" fill="none" stroke="#22d3ee" stroke-width="56" stroke-linecap="round" stroke-linejoin="round"/></svg>Vortix</a>
-<ul><li><a href="#inicio" class="on"><i>TSX</i>inicio.tsx</a></li><li><a href="#servicos"><i>TS</i>servicos.ts</a></li><li><a href="#sistemas"><i>TS</i>sistemas.ts</a></li><li><a href="#faq"><i>MD</i>duvidas.md</a></li></ul>
 <ul><li><a href="#inicio" class="on"><i>TSX</i>inicio.tsx</a></li><li><a href="#servicos"><i>TS</i>servicos.ts</a></li><li><a href="#sistemas"><i>TS</i>sistemas.ts</a></li><li><a href="#diferenciais"><i>TS</i>diferencial.ts</a></li><li><a href="#faq"><i>MD</i>duvidas.md</a></li></ul>
 <a class="btn" href="#contato" style="padding:9px 20px;font-size:14px">Pedir orçamento</a>
 </nav></div></header>
 
+<main>
+<section class="hero" id="inicio"><div class="w">
+<div>
+<div class="mono code" id="code" aria-label="const vortix = () => ship(); // sites, web apps e apps; await vortix.build('seu-projeto');"><b>1</b><span class="k">const</span> vortix = () =&gt; <span class="f">ship</span>();<br><b>2</b><span class="c">// sites · web apps · apps</span><br><b>3</b><span class="k">await</span> vortix.<span class="f">build</span>(<span class="s">'seu-projeto'</span>);<span class="cur"></span></div>
+<h1>Sites, web apps e aplicativos <span>sob medida.</span></h1>
+<p class="lead">Do primeiro rascunho até a ferramenta rodando no seu negócio, com suporte depois da entrega e atualizações que chegam sozinhas.</p>
+<div class="cta"><a class="btn" href="#contato">Pedir orçamento</a><a class="btn o" href="#servicos">Ver serviços</a></div>
+</div>
+<div class="stage">
+<svg id="hex" viewBox="140 110 744 824" role="img" aria-label="Logo da Vortix em 3D que acompanha o cursor"><defs><path id="hp" d="M512 220L770 370V670L512 820L252 670V370"/><path id="vp" d="M418 460L512 612L606 460"/><filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="26"/></filter></defs>
+<g class="bg" fill="none" stroke-width="3"><path d="M512 130L850 325V715L512 910L174 715V325Z"/><path d="M512 175L810 347V693L512 865L214 693V347Z" stroke-dasharray="4 16"/></g>
+<g fill="none" stroke-width="52" stroke-linecap="round" stroke-linejoin="round">
+<g class="ext"><use href="#hp" stroke="#1e1c4f"/><use href="#hp" stroke="#26235f"/><use href="#hp" stroke="#2f2b74"/><use href="#hp" stroke="#3a3589"/><use href="#hp" stroke="#4741a3"/><use href="#hp" stroke="#5751c0"/></g>
+<use href="#hp" stroke="#8b87ff" filter="url(#glow)" opacity=".5"/>
+<use href="#hp" stroke="#8b87ff"/>
+<g class="v"><g class="eye"><use href="#vp" stroke="#22d3ee" filter="url(#glow)" opacity=".7"/><use href="#vp" stroke="#22d3ee"/></g></g>
+</g></svg>
+<div class="mono hint"><span class="k">vortix</span>.<span class="f">watch</span>(<span class="s">'seu-cursor'</span>);</div>
+</div>
+</div></section>
 
+<section id="servicos" class="alt"><div class="w">
+<div class="mono">// o que eu faço</div>
+<h2>Tecnologia feita pra resolver <span>problema de verdade.</span></h2>
+<div class="svc">
+<article><div class="mono">sites</div><h3>Sites profissionais</h3><p>Rápidos, bonitos e prontos pro celular, pra apresentar sua empresa e transformar visita em contato.</p><a class="mono" href="#contato" style="color:var(--cy)">Institucional, landing page, portfólio ↗</a></article>
+<article><div class="mono">web apps</div><h3>Web apps e sistemas</h3><p>Ferramentas no navegador que organizam compras, ordens de serviço, cadastros e relatórios num lugar só.</p><a class="mono" href="#sistemas" style="color:var(--cy)">Painéis, cadastros, relatórios ↗</a></article>
+<article><div class="mono">apps</div><h3>Aplicativos</h3><p>Programas pra Windows instaláveis que fazem o que hoje é feito na mão, com atualização automática.</p><a class="mono" href="#contato" style="color:var(--cy)">Windows, instaláveis, offline ↗</a></article>
+</div></div></section>
 
-@@ -222,7 +229,7 @@ body{padding-left:48px}
+<section id="sistemas"><div class="w split">
+<div>
+<div class="mono">// sistemas sob medida</div>
+<h2>Seu negócio não precisa caber num <span>software genérico.</span></h2>
+<ul class="chk"><li>Painel com os números que importam</li><li>Cadastro de clientes, peças e fornecedores</li><li>Usuários com senha e permissões</li><li>Relatórios prontos pra imprimir</li><li>Atualizações chegando sozinhas nos computadores</li></ul>
+<a class="btn" href="#contato">Quero um sistema pro meu negócio</a>
+</div>
+<div class="panel" aria-label="Exemplo ilustrativo de painel">
+<div class="ph mono"><span>vortix / painel</span><b>● demonstração</b></div>
+<div class="kp"><div>Pedidos<strong>128</strong></div><div>Clientes<strong>342</strong></div><div>Pendentes<strong>7</strong></div></div>
+<div class="bars"><i style="height:35%"></i><i style="height:55%"></i><i style="height:45%"></i><i style="height:72%"></i><i style="height:60%"></i><i style="height:92%"></i><i style="height:68%"></i></div>
+</div></div></section>
+
+<section id="diferenciais" class="alt"><div class="w">
+<div class="mono">// diferencial</div>
+<p class="big">Não entrego só páginas. <span>Construo ferramentas que o seu negócio usa todo dia.</span></p>
+<div class="dif">
+<div><h3>Sob medida</h3><p>O escopo nasce do seu processo, não de um modelo fechado.</p></div>
+<div><h3>Suporte depois</h3><p>Entrega não é o fim. Ajustes e dúvidas continuam sendo atendidos.</p></div>
+<div><h3>Atualização automática</h3><p>Versão nova publicada e os computadores se atualizam sozinhos.</p></div>
+</div></div></section>
+
+<section id="sobre"><div class="w split">
+<div><div class="mono">// sobre</div><h2>Conversa direta, <span>sem intermediário.</span></h2></div>
+<p class="lead">Eu entendo como o seu dia a dia funciona e construo em cima disso. Já desenvolvi sistemas para oficina mecânica e controle de compras, trocando papel e planilha por programas que se atualizam sozinhos.</p>
+</div></section>
+
+<section id="faq" class="alt"><div class="w" style="max-width:800px">
+<div class="mono">// dúvidas</div>
+<h2>Antes de começar, <span>vamos esclarecer.</span></h2>
+<details><summary>Você faz sites e sistemas sob medida?</summary><p>Sim. O escopo é definido junto com você, a partir do objetivo e dos processos do seu negócio.</p></details>
+<details><summary>Posso contratar só um site, ou só um app?</summary><p>Pode. Cada serviço funciona separado, e dá pra crescer o projeto aos poucos.</p></details>
+<details><summary>Como recebo um orçamento?</summary><p>Chame no WhatsApp e conte o que precisa. Depois alinhamos escopo, prazo e valor, sem compromisso.</p></details>
+<details><summary>Tem suporte depois da entrega?</summary><p>Tem. Ajustes e dúvidas continuam sendo atendidos depois que o projeto vai ao ar.</p></details>
+</div></section>
+
+<section id="contato" class="final"><div class="w">
+<div class="mono">// tem um projeto em mente?</div>
+<h2>Vamos construir algo que <span>faça sentido pro seu negócio.</span></h2>
+<p class="lead" style="margin:0 auto">Me chama no WhatsApp e conta o que você precisa. A conversa não custa nada.</p>
+<div class="cta" style="justify-content:center"><a class="btn" href="https://wa.me/5537998620195?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20or%C3%A7ar%20um%20Site%2FApp%20com%20voc%C3%AA">Conversar no WhatsApp ↗</a></div>
+<p class="mono" style="margin-top:18px">(37) 99862-0195</p>
+</div></section>
+<section id="legal" class="alt"><div class="w" style="max-width:800px">
+<div class="mono">// informações legais</div>
+<h2>Termos e <span>privacidade.</span></h2>
+<p class="mono">Última atualização: 9 de dezembro de 2026</p>
+<p style="color:var(--muted)">Vortix Studio é o nome comercial de serviços prestados por Miguel Silva Alvarenga, pessoa física, CPF 705.***.***-43, com atendimento em Divinópolis/MG. O número completo é informado no orçamento e no contrato.</p>
+<details id="termos"><summary>Termos de uso</summary>
+<p>Ao acessar este site você concorda com estes termos. O conteúdo tem caráter informativo e não constitui proposta comercial: valores, prazos e escopo de cada projeto são definidos em orçamento e contrato próprios.</p>
+<p>Textos, marca, logotipo e elementos visuais da Vortix Studio são protegidos pela Lei nº 9.610/98 e pela Lei nº 9.279/96, e não podem ser copiados ou usados sem autorização por escrito.</p>
+<p>Os números e telas exibidos como demonstração são ilustrativos. A Vortix Studio não se responsabiliza por indisponibilidades temporárias do site nem por conteúdos de sites de terceiros acessados por links, como o WhatsApp.</p>
+<p>Estes termos podem ser atualizados a qualquer momento, e a versão vigente é sempre a publicada nesta página. Fica eleito o foro da comarca de Divinópolis/MG para resolver qualquer questão relacionada a eles.</p></details>
+<details id="privacidade"><summary>Política de privacidade (LGPD)</summary>
+<p>Esta política segue a Lei Geral de Proteção de Dados (Lei nº 13.709/2018). O site não tem formulários nem cadastro: os únicos dados pessoais tratados são os que você envia ao entrar em contato pelo WhatsApp, como nome, telefone e a descrição do seu projeto.</p>
+<p>Esses dados são usados só para responder seu contato, preparar orçamento e executar o serviço contratado, com base no legítimo interesse e na execução de contrato. Não vendemos nem compartilhamos seus dados com terceiros, exceto quando exigido por lei.</p>
+<p>As conversas pelo WhatsApp também estão sujeitas à política de privacidade do próprio WhatsApp (Meta). Os dados ficam guardados enquanto forem necessários para o atendimento ou pelo prazo exigido por lei.</p>
+<p>Você pode pedir a qualquer momento acesso, correção ou exclusão dos seus dados, ou tirar dúvidas sobre esta política, pelo WhatsApp (37) 99862-0195.</p></details>
+<details id="cookies"><summary>Cookies</summary>
+<p>Este site não usa cookies de rastreamento, publicidade nem ferramentas de análise. As fontes são carregadas do Google Fonts, que pode registrar dados técnicos de acesso, como o endereço IP, conforme a política do Google.</p></details>
+<details id="servicos-contratados"><summary>Condições dos serviços</summary>
+<p>Cada projeto tem orçamento com escopo, prazo, valor e forma de pagamento definidos antes do início. Alterações fora do escopo combinado são orçadas à parte.</p>
+<p>O suporte pós-entrega cobre correções de falhas no que foi entregue, no prazo informado no orçamento. Novas funcionalidades, hospedagem, domínio e serviços de terceiros são combinados separadamente.</p></details>
+</div></section>
+</main>
+
 <footer><div class="w">
 <div class="fg">
+<div><a href="#inicio" class="logo" style="color:var(--text)">Vortix</a><p>Sites, web apps e aplicativos sob medida pra quem quer trocar o trabalho manual por ferramenta que funciona.</p></div>
+<div><b>Navegação</b><a href="#inicio">Início</a><a href="#servicos">Serviços</a><a href="#diferenciais">Diferencial</a><a href="#faq">Dúvidas</a></div>
+<div><b>Serviços</b><a href="#servicos">Sites</a><a href="#sistemas">Sistemas</a><a href="#servicos">Aplicativos</a></div>
+<div><b>Contato</b><a href="https://wa.me/5537998620195">WhatsApp</a><span>(37) 99862-0195</span><b style="margin-top:18px">Legal</b><a href="#termos">Termos de uso</a><a href="#privacidade">Privacidade</a><a href="#cookies">Cookies</a></div>
+</div>
+<div class="copy"><span>© 2026 Vortix Studio · Miguel Silva Alvarenga · CPF 705.***.***-43. Todos os direitos reservados.</span><span class="mono">// feito com código, não com template</span></div>
+</div></footer>
+<a class="zap" href="https://wa.me/5537998620195?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20or%C3%A7ar%20um%20Site%2FApp%20com%20voc%C3%AA">WhatsApp</a>
+<script>
+function openLegal(){var d=document.getElementById(location.hash.slice(1));if(d&&d.tagName==='DETAILS'){d.open=true;d.scrollIntoView()}}
+addEventListener('hashchange',openLegal);openLegal();
+(function(){
+var hex=document.getElementById('hex'),v=hex.querySelector('.v'),ext=hex.querySelectorAll('.ext use'),bg=hex.querySelector('.bg');
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var tx=0,ty=0,x=0,y=0,last=-1e4;
+function cl(n){return Math.max(-1,Math.min(1,n))}
+addEventListener('pointermove',function(e){if(e.pointerType!=='mouse')return;var r=hex.getBoundingClientRect();tx=cl((e.clientX-r.left-r.width/2)/(innerWidth/2));ty=cl((e.clientY-r.top-r.height/2)/(innerHeight/2));last=performance.now()});
+function frame(t){
+if(t-last>2500){tx=Math.cos(t/1700)*.55;ty=Math.sin(t/1700)*.4}
+x+=(tx-x)*.07;y+=(ty-y)*.07;
+hex.style.transform='rotateY('+x*18+'deg) rotateX('+(-y*18)+'deg)';
+ext.forEach(function(u,i){var k=(ext.length-i)*7;u.setAttribute('transform','translate('+(-x*k)+' '+(-y*k)+')')});
+bg.setAttribute('transform','translate('+(-x*28)+' '+(-y*28)+')');
+v.setAttribute('transform','translate('+x*78+' '+y*78+')');
+requestAnimationFrame(frame)}
+requestAnimationFrame(frame);
+})();
+var order=['inicio','servicos','sistemas','diferenciais','sobre','faq','contato','legal'],tabs=document.querySelectorAll('nav ul a'),tick=0;
+function spy(){tick=0;var y=innerHeight*.45,cur=order[0];order.forEach(function(id){var el=document.getElementById(id);if(el&&el.getBoundingClientRect().top<=y)cur=id});if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)cur=order[order.length-1];if(cur==='sobre')cur='diferenciais';tabs.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+cur)})}
+function req(){if(!tick)tick=requestAnimationFrame(spy)}
+addEventListener('scroll',req,{passive:true});addEventListener('resize',req);spy();
+(function(){
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var box=document.getElementById('code');
+var L=[[['k','const'],['',' vortix = () => '],['f','ship'],['','();']],[['c','// sites · web apps · apps']],[['k','await'],['',' vortix.'],['f','build'],['','('],['s',"'seu-projeto'"],['',');']]];
+var li=0,si=0,ci=0;
+function esc(t){return t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function render(){var h='';for(var i=0;i<=li&&i<L.length;i++){h+=(i?'<br>':'')+'<b>'+(i+1)+'</b>';var segs=L[i];for(var j=0;j<segs.length;j++){if(i===li&&j>si)break;var t=(i===li&&j===si)?segs[j][1].slice(0,ci):segs[j][1];h+=segs[j][0]?'<span class="'+segs[j][0]+'">'+esc(t)+'</span>':esc(t)}}box.innerHTML=h+'<span class="cur"></span>'}
+function tick(){if(li>=L.length)return;var seg=L[li][si];ci++;if(ci>seg[1].length){ci=0;si++;if(si>=L[li].length){si=0;li++;render();setTimeout(tick,li<L.length?380:0);return}}render();setTimeout(tick,ci===0?0:28+Math.random()*55)}
+li=0;box.innerHTML='<b>1</b><span class="cur"></span>';setTimeout(tick,500);
+})();
+</script>
+</body>
+</html>
