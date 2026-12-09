@@ -237,8 +237,7 @@ var hex=document.getElementById('hex'),v=hex.querySelector('.v'),ext=hex.querySe
 if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
 var tx=0,ty=0,x=0,y=0,last=-1e4;
 function cl(n){return Math.max(-1,Math.min(1,n))}
-addEventListener('pointermove',function(e){var r=hex.getBoundingClientRect();tx=cl((e.clientX-r.left-r.width/2)/(innerWidth/2));ty=cl((e.clientY-r.top-r.height/2)/(innerHeight/2));last=performance.now()});
-addEventListener('deviceorientation',function(e){if(e.gamma!=null){tx=cl(e.gamma/30);ty=cl((e.beta-45)/30);last=performance.now()}});
+addEventListener('pointermove',function(e){if(e.pointerType!=='mouse')return;var r=hex.getBoundingClientRect();tx=cl((e.clientX-r.left-r.width/2)/(innerWidth/2));ty=cl((e.clientY-r.top-r.height/2)/(innerHeight/2));last=performance.now()});
 function frame(t){
 if(t-last>2500){tx=Math.cos(t/1700)*.55;ty=Math.sin(t/1700)*.4}
 x+=(tx-x)*.07;y+=(ty-y)*.07;
