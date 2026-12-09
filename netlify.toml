@@ -11,11 +11,17 @@
     Strict-Transport-Security = "max-age=31536000"
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
-    Permissions-Policy = "accelerometer=(), autoplay=(), camera=(), display-capture=(), encrypted-media=(), fullscreen=(self), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), midi=(), payment=(), publickey-credentials-get=(), usb=(), interest-cohort=(), browsing-topics=()"
+    Permissions-Policy = "accelerometer=(), autoplay=(), camera=(), display-capture=(), encrypted-media=(), fullscreen=(self), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), midi=(), payment=(), publickey-credentials-get=(), usb=()"
     Cross-Origin-Opener-Policy = "same-origin"
-    Cross-Origin-Resource-Policy = "same-origin"
     X-Permitted-Cross-Domain-Policies = "none"
-    X-DNS-Prefetch-Control = "off"
+
+# O script do site só pode ser usado pelo próprio site. As imagens ficam
+# liberadas para que a prévia de links (WhatsApp, redes sociais) continue
+# mostrando o og-image.png.
+[[headers]]
+  for = "/app.js"
+  [headers.values]
+    Cross-Origin-Resource-Policy = "same-origin"
 
 # Impede que arquivos de configuração e de código do servidor sejam baixados.
 [[redirects]]
