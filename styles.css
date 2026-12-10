@@ -157,3 +157,6 @@ ol.st b{display:block;color:var(--text);font-size:17px;margin-bottom:4px}
 .pf .th img[src$=".webp"]{object-position:top}
 .pr h3{font-size:26px;letter-spacing:-.5px}
 .dep{margin:50px 0 0;border-left:3px solid var(--vio);padding-left:24px;max-width:46em}.dep blockquote{margin:0}.dep p{margin:0 0 14px;font-size:clamp(18px,2.4vw,24px);line-height:1.5;font-weight:600;letter-spacing:-.3px}
+
+@media (max-width:380px){header .w{padding:0 12px}nav{gap:6px}nav .logo{font-size:18px;gap:6px}nav .logo svg{width:28px;height:28px}nav>.btn{padding:8px 12px!important;font-size:13px!important}.mb{width:36px}}
+@media (max-width:380px){.fg{grid-template-columns:minmax(0,1fr)}}

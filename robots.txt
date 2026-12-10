@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://vortixstudio.netlify.app/sitemap.xml
+Sitemap: https://vortixdev.vercel.app/sitemap.xml

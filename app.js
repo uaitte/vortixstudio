@@ -182,3 +182,6 @@ else if (e.key === 'Enter' && shown[sel]) { e.preventDefault(); run(shown[sel]);
 });
 });
 })();
+
+// Ano do rodapé
+(function () { var a = document.getElementById('ano'); if (a) a.textContent = Math.max(2026, new Date().getFullYear()); })();

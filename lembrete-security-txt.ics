@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vortix//PT
+BEGIN:VEVENT
+UID:securitytxt@vortix
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20271109
+RRULE:FREQ=YEARLY
+SUMMARY:Renovar o security.txt do site Vortix
+DESCRIPTION:Atualizar a linha Expires em .well-known/security.txt (menos de 1 ano à frente) e publicar.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Renovar security.txt
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
