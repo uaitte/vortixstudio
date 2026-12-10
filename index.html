@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Vortix — Sites, web apps e aplicativos sob medida</title>
-<meta name="claude:search" content="Site da Vortix, estúdio que cria sites, web apps, aplicativos e sistemas sob medida para pequenos negócios. Tem um hexágono gigante com um V que segue o mouse, seções de serviços, sistemas, diferenciais, sobre, perguntas frequentes, termos de uso, política de privacidade, cookies e contato por WhatsApp. Visual escuro azul-marinho com roxo e ciano imitando um editor de código como o VS Code, com abas de arquivos, barra lateral e barra de status.">
 <meta name="description" content="Vortix Studio cria sites, web apps e aplicativos Windows sob medida para pequenos negócios em Divinópolis/MG. Veja projetos entregues e peça orçamento pelo WhatsApp.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://vortixstudio.netlify.app/">
@@ -21,7 +20,8 @@
 <meta name="twitter:title" content="Vortix — Sites, web apps e aplicativos sob medida">
 <meta name="twitter:description" content="Sites, web apps e aplicativos sob medida para pequenos negócios. Divinópolis/MG.">
 <meta name="twitter:image" content="https://vortixstudio.netlify.app/og-image.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Vortix Studio", "url": "https://vortixstudio.netlify.app/", "image": "https://vortixstudio.netlify.app/og-image.png", "description": "Estúdio que cria sites, web apps, aplicativos e sistemas sob medida para pequenos negócios.", "email": "vortixdevstudio@gmail.com", "founder": {"@type": "Person", "name": "Miguel Silva Alvarenga"}, "address": {"@type": "PostalAddress", "addressLocality": "Divinópolis", "addressRegion": "MG", "addressCountry": "BR"}, "areaServed": "BR", "knowsAbout": ["Criação de sites", "Web apps", "Aplicativos para Windows", "Sistemas sob medida"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Vortix Studio", "url": "https://vortixstudio.netlify.app/", "image": "https://vortixstudio.netlify.app/og-image.png", "description": "Estúdio que cria sites, web apps, aplicativos e sistemas sob medida para pequenos negócios.", "email": "vortixdevstudio@gmail.com", "founder": {"@type": "Person", "name": "Miguel Silva Alvarenga"}, "address": {"@type": "PostalAddress", "addressLocality": "Divinópolis", "addressRegion": "MG", "addressCountry": "BR"}, "areaServed": "BR", "priceRange": "A partir de R$ 800", "knowsAbout": ["Criação de sites", "Web apps", "Aplicativos para Windows", "Sistemas sob medida"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Você faz sites e sistemas sob medida?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. O escopo é definido junto com você, a partir do objetivo e dos processos do seu negócio."}}, {"@type": "Question", "name": "Quanto custa?", "acceptedAnswer": {"@type": "Answer", "text": "Os projetos começam em R$ 800. O valor final depende do escopo e é definido no orçamento, sem compromisso. Hospedagem, domínio e suporte 24h ficam no plano mensal de R$ 400."}}, {"@type": "Question", "name": "Quanto tempo leva?", "acceptedAnswer": {"@type": "Answer", "text": "O prazo mínimo é de 2 semanas. O prazo final depende do escopo e fica definido no orçamento, antes de começar."}}, {"@type": "Question", "name": "Hospedagem e domínio estão incluídos?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. O plano mensal de R$ 400 inclui hospedagem, domínio e suporte 24h."}}, {"@type": "Question", "name": "Tem suporte depois da entrega?", "acceptedAnswer": {"@type": "Answer", "text": "Tem. O plano mensal inclui suporte 24h, com ajustes e dúvidas atendidos depois que o projeto vai ao ar."}}, {"@type": "Question", "name": "Posso contratar só um site, ou só um app?", "acceptedAnswer": {"@type": "Answer", "text": "Pode. Cada serviço funciona separado, e dá pra crescer o projeto aos poucos."}}, {"@type": "Question", "name": "Como recebo um orçamento?", "acceptedAnswer": {"@type": "Answer", "text": "Chame no WhatsApp e conte o que precisa. Depois alinhamos escopo, prazo e valor, sem compromisso."}}, {"@type": "Question", "name": "Atende fora de Divinópolis?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Em Divinópolis e região o atendimento pode ser presencial; no resto do Brasil, é à distância, pelo WhatsApp."}}]}</script>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" href="favicon-192.png" type="image/png" sizes="192x192">
@@ -29,149 +29,25 @@
 <meta name="theme-color" content="#0b0e1a">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#f4f5fb;--bg2:#fff;--text:#12152a;--muted:#4a4f72;--soft:#3a3f63;--line:#dde0f0;--vio:#5b56e0;--cy:#0e7490;--hexbg:#eceefa;
-box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b0e1a;--bg2:#121629;--text:#f2f3ff;--muted:#a6abcc;--soft:#c9ccea;--btn:#6560ec;--line:#22284a;--vio:#8b87ff;--cy:#22d3ee;--hexbg:#131730;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0b0e1a;--bg2:#121629;--text:#f2f3ff;--muted:#a6abcc;--soft:#c9ccea;--btn:#6560ec;--line:#22284a;--vio:#8b87ff;--cy:#22d3ee;--hexbg:#131730;color-scheme:dark}
-html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px))}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Poppins,system-ui,"Segoe UI",sans-serif}
-a{color:inherit;text-decoration:none}
-a:focus-visible,summary:focus-visible{outline:2px solid var(--cy);outline-offset:3px;border-radius:6px}
-.w{max-width:1120px;margin:0 auto;padding:0 22px}
-.mono{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace;color:var(--muted);font-size:14px}
-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
-nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
-.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:21px;letter-spacing:-.5px}
-nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-size:14px;color:var(--muted)}
-nav ul a:hover{color:var(--text)}
-.btn{display:inline-block;background:var(--btn,var(--vio));color:#fff;padding:14px 26px;border-radius:999px;font-weight:600}
-.btn.o{background:none;border:1.5px solid var(--line);color:var(--text)}
-.btn:hover{filter:brightness(1.1)}
-h1{font-size:clamp(38px,6.4vw,72px);line-height:1.02;letter-spacing:-2px;margin:14px 0 22px;font-weight:800}
-h1 span,h2 span{color:var(--cy)}
-h2{font-size:clamp(28px,4.2vw,44px);line-height:1.1;letter-spacing:-1px;margin:10px 0 16px;font-weight:800}
-p.lead{color:var(--muted);font-size:18px;max-width:34em}
-section{padding:90px 0}
-.hero{padding:70px 0 40px}
-.hero .w{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
-.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
-.stage{perspective:900px;display:grid;place-items:center}
-#hex{width:100%;max-width:440px;transition:transform .25s ease-out}
-#hex .v{transition:transform .15s ease-out}
-.hint{text-align:center;margin-top:6px}
-.svc{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);margin-top:40px}
-.svc article{padding:32px 28px 32px 0;border-right:1px solid var(--line)}
-.svc article+article{padding-left:28px}.svc article:last-child{border-right:0}
-.svc h3{font-size:22px;margin:14px 0 8px}
-.svc p{color:var(--muted);margin:0 0 16px}
-.alt{background:var(--bg2);border-block:1px solid var(--line)}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
-ul.chk{list-style:none;padding:0;margin:22px 0 30px}
-ul.chk li{padding:8px 0 8px 30px;position:relative;border-bottom:1px dashed var(--line)}
-ul.chk li::before{content:"";position:absolute;left:4px;top:17px;width:10px;height:10px;border:2.5px solid var(--cy);border-top:0;border-left:0;transform:rotate(45deg) translate(-2px,-4px)}
-.panel{background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:20px}
-.ph{display:flex;justify-content:space-between;font-size:12px;margin-bottom:16px}
-.ph b{color:var(--cy);font-weight:500}
-.kp{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-.kp div{background:var(--bg2);border-radius:12px;padding:12px;font-size:12px;color:var(--muted)}
-.kp strong{display:block;font-size:24px;color:var(--text)}
-.bars{display:flex;align-items:flex-end;gap:8px;height:120px;margin-top:16px}
-.bars i{flex:1;background:var(--vio);border-radius:6px 6px 2px 2px;opacity:.85}
-.bars i:nth-child(6){background:var(--cy);opacity:1}
-.big{font-size:clamp(28px,4.6vw,52px);font-weight:800;line-height:1.1;letter-spacing:-1.5px;max-width:20em}
-.big span{color:var(--soft)}
-.dif{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:46px}
-.dif h3{margin:0 0 6px;font-size:18px}.dif p{margin:0;color:var(--muted)}
-.dif div{border-left:3px solid var(--vio);padding-left:18px}
-details{border-bottom:1px solid var(--line);padding:20px 0}
-summary{cursor:pointer;font-weight:600;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:20px}
-summary::after{content:"+";color:var(--cy);font-size:24px;line-height:1}
-details[open] summary::after{content:"−"}
-details p{color:var(--muted);margin:10px 0 0}
-.final{text-align:center}
-.final h2{max-width:16em;margin-inline:auto}
-footer{border-top:1px solid var(--line);padding:50px 0 30px;font-size:14px;color:var(--muted)}
-.fg{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:30px}
-.fg b{display:block;color:var(--text);margin-bottom:10px}
-.fg a{display:block;padding:3px 0}.fg a:hover{color:var(--text)}
-.copy{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
-.zap{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));background:#15803d;color:#fff;padding:14px 22px 14px 18px;border-radius:999px;font-weight:600;box-shadow:0 8px 24px rgba(0,0,0,.35);z-index:12;display:flex;align-items:center;gap:10px;transition:transform .2s,filter .2s}
-.zap svg{width:24px;height:24px;fill:currentColor;flex:none}.zap:hover{transform:translateY(-2px);filter:brightness(1.08)}
-@media (max-width:640px){.zap{width:58px;height:58px;padding:0;justify-content:center}.zap span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.zap svg{width:30px;height:30px}}
-@media (max-width:820px){nav ul{display:none}.hero .w,.split,.dif{grid-template-columns:1fr}#hex{max-width:260px}.stage{order:-1}
-.svc{grid-template-columns:1fr}.svc article,.svc article+article{padding:26px 0;border-right:0;border-bottom:1px solid var(--line)}.fg{grid-template-columns:1fr 1fr}}
-@media (prefers-reduced-motion:reduce){#hex,#hex .v{transition:none}html{scroll-behavior:auto}}
-:root{--cm:#656a94;--kw:#6d68f0;--fn:#0e7490;--chrome:#e9ebf5}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--cm:#8187b4;--kw:#8b87ff;--fn:#22d3ee;--chrome:#080a14}}
-:root[data-theme="dark"]{--cm:#8187b4;--kw:#8b87ff;--fn:#22d3ee;--chrome:#080a14}
-.mono{color:var(--cm)}.k{color:var(--kw)}.f{color:var(--fn)}
-h1 span,h2 span{color:var(--fn)}
-header{background:var(--chrome);backdrop-filter:none}
-body::before{background:var(--chrome)}
-nav{height:52px}
-nav ul{gap:0;align-self:stretch;font-family:"JetBrains Mono",monospace;font-size:13px}
-nav ul li{display:flex}
-nav ul a{display:flex;align-items:center;gap:8px;padding:0 16px;border-right:1px solid var(--line);border-top:2px solid transparent;margin-bottom:-1px}
-nav ul li:first-child a{border-left:1px solid var(--line)}
-nav ul a.on{background:var(--bg);color:var(--text);border-top-color:var(--fn)}
-nav ul a i{font-style:normal;color:var(--fn);font-size:10px;font-weight:500}
-body{padding-left:48px}
-.act{position:fixed;left:0;top:0;bottom:0;width:48px;background:var(--chrome);border-right:1px solid var(--line);z-index:9;display:flex;flex-direction:column;align-items:center;gap:20px;padding-top:calc(66px + env(safe-area-inset-top,0px));color:var(--cm)}
-.act a{border-left:2px solid transparent;padding:4px 11px}.act a:hover{color:var(--text)}
-.act svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;display:block}
-.code{color:var(--text);font-size:15px;line-height:1.9;margin-bottom:6px}
-.code b{display:inline-block;width:28px;color:var(--cm);font-weight:400}
-.code .c{color:var(--cm)}
-.panel{padding:0;overflow:hidden}.panel .ph{background:var(--chrome);padding:10px 16px;margin:0;border-bottom:1px solid var(--line)}
-.panel .kp,.panel .bars{margin:16px}
-.cur{display:inline-block;width:9px;height:1.15em;background:var(--fn);vertical-align:-4px;margin-left:2px;animation:blink 1s steps(1) infinite}
-@keyframes blink{50%{opacity:0}}
-.code{min-height:5.8em}.code .s,.hint .s{color:#e0a060}
-#hex,#hex .v{transition:none;overflow:visible}
-#hex .bg{stroke:var(--line)}
-#hex .eye{transform-box:fill-box;transform-origin:center;animation:pisca 6s infinite}
-@keyframes pisca{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.12)}}
-.hint{font-size:13px;margin-top:14px;border:1px solid var(--line);border-radius:999px;padding:5px 16px;background:var(--chrome)}
-@media (prefers-reduced-motion:reduce){#hex .eye{animation:none}}
-@media (max-width:820px){.act{display:none}body{padding-left:0}}
-.pf{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
-.pf article{background:var(--bg);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,border-color .2s}
-.pf article:hover{transform:translateY(-3px);border-color:var(--vio)}
-.pf .th{aspect-ratio:1200/630;background:var(--hexbg);border-bottom:1px solid var(--line);overflow:hidden}
-.pf .th img{width:100%;height:100%;object-fit:cover;display:block}
-.pf .th.cd{padding:16px 18px;font-family:"JetBrains Mono",ui-monospace,Consolas,monospace;font-size:12.5px;line-height:1.7;color:var(--muted)}
-.pf .th.cd .dots{display:flex;gap:6px;margin-bottom:10px}.pf .th.cd .dots i{width:9px;height:9px;border-radius:50%;background:var(--line)}
-.pf .th.cd b{color:var(--cy);font-weight:500}.pf .th.cd em{color:var(--vio);font-style:normal}
-.pf .bd{padding:22px;display:flex;flex-direction:column;gap:8px;flex:1}
-.pf h3{margin:0;font-size:20px}.pf p{margin:0;color:var(--muted);font-size:15px}
-.pf .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:12px}
-.pf .tags span{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:2px 10px;color:var(--muted)}
-.pf a.lk{margin-top:12px;color:var(--cy);font-weight:600;font-size:14px}.pf a.lk:hover{text-decoration:underline}
-@media (max-width:900px){.pf{grid-template-columns:1fr}}
-@media (max-width:1300px){nav ul a{padding:0 11px;gap:6px}nav ul{font-size:12px}nav ul a i{font-size:9px}}
-@media (max-width:1160px){nav ul a{padding:0 9px}nav ul a i{display:none}}
-@media (max-width:1010px){nav ul{display:none}}
-nav .btn,nav .logo{white-space:nowrap;flex:none}
-</style>
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div class="act"><a href="#inicio" aria-label="Início"><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg></a><a href="#servicos" aria-label="Serviços"><svg viewBox="0 0 24 24"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg></a><a href="#contato" aria-label="Contato"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg></a></div>
+<a class="skip" href="#main">Pular para o conteúdo</a>
+<div class="act"><a href="#inicio" aria-label="Início"><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg></a><a href="#servicos" aria-label="Serviços"><svg viewBox="0 0 24 24"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg></a><a href="#contato" aria-label="Contato"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg></a><button type="button" data-act="pal" title="Comandos (Ctrl+K)" aria-label="Abrir paleta de comandos"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4zM8 10l3 2-3 2M13 15h4"/></svg></button><button type="button" data-act="theme" title="Alternar tema" aria-label="Alternar tema claro e escuro"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 4v16"/></svg></button></div>
 <header><div class="w"><nav>
 <a href="#inicio" class="logo"><svg width="34" height="34" viewBox="200 170 624 704" aria-hidden="true"><path d="M512 220L770 370V670L512 820L252 670V370" fill="none" stroke="#8b87ff" stroke-width="56" stroke-linecap="round" stroke-linejoin="round"/><path d="M418 460L512 612L606 460" fill="none" stroke="#22d3ee" stroke-width="56" stroke-linecap="round" stroke-linejoin="round"/></svg>Vortix</a>
-<ul><li><a href="#inicio" class="on"><i>TSX</i>inicio.tsx</a></li><li><a href="#servicos"><i>TS</i>servicos.ts</a></li><li><a href="#sistemas"><i>TS</i>sistemas.ts</a></li><li><a href="#portfolio"><i>TS</i>portfolio.ts</a></li><li><a href="#diferenciais"><i>TS</i>diferencial.ts</a></li><li><a href="#faq"><i>MD</i>duvidas.md</a></li></ul>
+<ul><li><a href="#inicio" class="on"><i aria-hidden="true">TSX</i>inicio.tsx</a></li><li><a href="#servicos"><i aria-hidden="true">TS</i>servicos.ts</a></li><li><a href="#sistemas"><i aria-hidden="true">TS</i>sistemas.ts</a></li><li><a href="#portfolio"><i aria-hidden="true">TS</i>portfolio.ts</a></li><li><a href="#diferenciais"><i aria-hidden="true">TS</i>diferencial.ts</a></li><li><a href="#faq"><i aria-hidden="true">MD</i>duvidas.md</a></li></ul>
 <a class="btn" href="#contato" style="padding:9px 20px;font-size:14px">Pedir orçamento</a>
-</nav></div></header>
+<button class="mb" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></nav><div id="menu" hidden><a href="#inicio">inicio.tsx</a><a href="#servicos">servicos.ts</a><a href="#sistemas">sistemas.ts</a><a href="#portfolio">portfolio.ts</a><a href="#processo">como-funciona</a><a href="#precos">precos</a><a href="#diferenciais">diferencial.ts</a><a href="#faq">duvidas.md</a><a href="#contato">contato</a><button type="button" data-act="pal">Paleta de comandos</button><button type="button" data-act="theme">Alternar tema claro/escuro</button></div></div></header>
 
-<main>
+<main id="main">
 <section class="hero" id="inicio"><div class="w">
 <div>
-<div class="mono code" id="code" aria-label="const vortix = () => ship(); // sites, web apps e apps; await vortix.build('seu-projeto');"><b>1</b><span class="k">const</span> vortix = () =&gt; <span class="f">ship</span>();<br><b>2</b><span class="c">// sites · web apps · apps</span><br><b>3</b><span class="k">await</span> vortix.<span class="f">build</span>(<span class="s">'seu-projeto'</span>);<span class="cur"></span></div>
+<div class="mono code" id="code" role="img" aria-label="const vortix = () => ship(); // sites, web apps e apps; await vortix.build('seu-projeto');"><b>1</b><span class="k">const</span> vortix = () =&gt; <span class="f">ship</span>();<br><b>2</b><span class="c">// sites · web apps · apps</span><br><b>3</b><span class="k">await</span> vortix.<span class="f">build</span>(<span class="s">'seu-projeto'</span>);<span class="cur"></span></div>
 <h1>Sites, web apps e aplicativos <span>sob medida.</span></h1>
 <p class="lead">Do primeiro rascunho até a ferramenta rodando no seu negócio, com suporte depois da entrega e atualizações que chegam sozinhas.</p>
 <div class="cta"><a class="btn" href="#contato">Pedir orçamento</a><a class="btn o" href="#servicos">Ver serviços</a></div>
+<p class="mono" style="margin:18px 0 0;font-size:13px">Divinópolis/MG e região, e todo o Brasil à distância.</p>
 </div>
 <div class="stage">
 <svg id="hex" viewBox="140 110 744 824" role="img" aria-label="Logo da Vortix em 3D que acompanha o cursor"><defs><path id="hp" d="M512 220L770 370V670L512 820L252 670V370"/><path id="vp" d="M418 460L512 612L606 460"/><filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="26"/></filter></defs>
@@ -213,60 +89,65 @@ nav .btn,nav .logo{white-space:nowrap;flex:none}
 <h2>Projetos que <span>já entreguei.</span></h2>
 <div class="pf">
 <article><div class="th"><img src="portfolio-edercar.jpg" width="800" height="420" loading="lazy" alt="Site da Eder Car Mecânica, oficina em Divinópolis"></div><div class="bd"><div class="mono">site</div><h3>Eder Car Mecânica</h3><p>Site institucional de uma oficina em Divinópolis, com serviços, avaliações do Google e agendamento pelo WhatsApp.</p><div class="tags"><span>Site</span><span>SEO</span><span>WhatsApp</span></div><a class="lk" href="https://edercar-divinopolis.vercel.app/" target="_blank" rel="noopener noreferrer">Ver site no ar ↗</a></div></article>
-<article><div class="th cd" aria-hidden="true"><div class="dots"><i></i><i></i><i></i></div><div><b>EderCompras</b>.<em>exe</em></div><div>// controle de compras</div><div>atualização: <b>automática</b></div></div><div class="bd"><div class="mono">app windows</div><h3>Eder Compras</h3><p>Aplicativo instalável para controlar as compras da oficina, com atualização automática: a versão nova sai e o programa se atualiza sozinho.</p><div class="tags"><span>Windows</span><span>Instalável</span><span>Atualização automática</span></div></div></article>
-<article><div class="th cd" aria-hidden="true"><div class="dots"><i></i><i></i><i></i></div><div><b>Edercar</b>-<em>Oficina</em></div><div>// sistema para oficina</div><div>versão: <b>1.1.9</b></div></div><div class="bd"><div class="mono">sistema windows</div><h3>Edercar Oficina</h3><p>Sistema instalável para a rotina da oficina mecânica, no lugar do papel e da planilha.</p><div class="tags"><span>Windows</span><span>Instalável</span><span>Sob medida</span></div></div></article>
-</div></div></section>
+<article><div class="th"><img src="portfolio-compras.webp" width="1200" height="616" loading="lazy" alt="Tela inicial do Controle de Compras, com totais da semana, do mês e do dia e a lista dos últimos lançamentos"></div><div class="bd"><div class="mono">app windows</div><h3>Eder Compras</h3><p>Aplicativo instalável para controlar as compras da oficina, com atualização automática: a versão nova sai e o programa se atualiza sozinho.</p><div class="tags"><span>Windows</span><span>Instalável</span><span>Atualização automática</span></div></div></article>
+<article><div class="th"><img src="portfolio-oficina.webp" width="1200" height="616" loading="lazy" alt="Painel de atendimento do Edercar Oficina, com as ordens de serviço da oficina em cartões"></div><div class="bd"><div class="mono">sistema windows</div><h3>Edercar Oficina</h3><p>Sistema instalável para a rotina da oficina mecânica, no lugar do papel e da planilha.</p><div class="tags"><span>Windows</span><span>Instalável</span><span>Sob medida</span></div></div></article>
+</div><figure class="dep"><blockquote><p>Gostamos muito do resultado! O site ficou do jeito que queríamos, bonito, moderno e fácil de navegar. Tudo muito bem feito e organizado. Obrigado pela dedicação e por entender nossa ideia. Ficamos muito satisfeitos com o trabalho! 👏</p></blockquote><figcaption class="mono">Eder Car Mecânica, Divinópolis/MG, sobre o site institucional</figcaption></figure></div></section>
 
 <section id="diferenciais"><div class="w">
 <div class="mono">// diferencial</div>
 <p class="big">Não entrego só páginas. <span>Construo ferramentas que o seu negócio usa todo dia.</span></p>
 <div class="dif">
 <div><h3>Sob medida</h3><p>O escopo nasce do seu processo, não de um modelo fechado.</p></div>
-<div><h3>Suporte depois</h3><p>Entrega não é o fim. Ajustes e dúvidas continuam sendo atendidos.</p></div>
+<div><h3>Suporte depois</h3><p>Suporte 24h incluso no plano mensal, com ajustes e dúvidas atendidos depois da entrega.</p></div>
 <div><h3>Atualização automática</h3><p>Versão nova publicada e os computadores se atualizam sozinhos.</p></div>
-</div></div></section>
+</div><div class="steps" id="processo"><div class="mono">// como funciona</div><h2>Do primeiro contato até o projeto rodando.</h2><ol class="st"><li><b>Conversa</b>Você conta o que precisa pelo WhatsApp.</li><li><b>Orçamento</b>Alinhamos escopo, prazo e valor, sem compromisso.</li><li><b>Desenvolvimento</b>Construo em cima do seu dia a dia, não de um modelo fechado.</li><li><b>Entrega</b>O projeto vai ao ar ou é instalado nos seus computadores.</li><li><b>Suporte</b>Ajustes e dúvidas continuam sendo atendidos.</li></ol></div><div class="steps" id="precos"><div class="mono">// quanto custa</div><h2>Preço claro antes de começar.</h2><div class="dif pr"><div><h3>A partir de R$ 800</h3><p>Por projeto. O valor final depende do escopo e é definido no orçamento.</p></div><div><h3>Prazo mínimo de 2 semanas</h3><p>O prazo final fica combinado no orçamento, antes de começar.</p></div><div><h3>R$ 400 por mês</h3><p>Plano com hospedagem, domínio e suporte 24h incluídos.</p></div></div></div></div></section>
 
 <section id="sobre"><div class="w split">
 <div><div class="mono">// sobre</div><h2>Conversa direta, <span>sem intermediário.</span></h2></div>
-<p class="lead">Eu entendo como o seu dia a dia funciona e construo em cima disso. Já desenvolvi sistemas para oficina mecânica e controle de compras, trocando papel e planilha por programas que se atualizam sozinhos.</p>
+<p class="lead">Eu entendo como o seu dia a dia funciona e construo em cima disso. Já desenvolvi sistemas para oficina mecânica e controle de compras, trocando papel e planilha por programas que se atualizam sozinhos. Atendo Divinópolis e região e, à distância, o Brasil todo.</p>
 </div></section>
 
 <section id="faq" class="alt"><div class="w" style="max-width:800px">
 <div class="mono">// dúvidas</div>
 <h2>Antes de começar, <span>vamos esclarecer.</span></h2>
 <details><summary>Você faz sites e sistemas sob medida?</summary><p>Sim. O escopo é definido junto com você, a partir do objetivo e dos processos do seu negócio.</p></details>
+<details><summary>Quanto custa?</summary><p>Os projetos começam em R$ 800. O valor final depende do escopo e é definido no orçamento, sem compromisso. Hospedagem, domínio e suporte 24h ficam no plano mensal de R$ 400.</p></details>
+<details><summary>Quanto tempo leva?</summary><p>O prazo mínimo é de 2 semanas. O prazo final depende do escopo e fica definido no orçamento, antes de começar.</p></details>
+<details><summary>Hospedagem e domínio estão incluídos?</summary><p>Sim. O plano mensal de R$ 400 inclui hospedagem, domínio e suporte 24h.</p></details>
+<details><summary>Tem suporte depois da entrega?</summary><p>Tem. O plano mensal inclui suporte 24h, com ajustes e dúvidas atendidos depois que o projeto vai ao ar.</p></details>
 <details><summary>Posso contratar só um site, ou só um app?</summary><p>Pode. Cada serviço funciona separado, e dá pra crescer o projeto aos poucos.</p></details>
 <details><summary>Como recebo um orçamento?</summary><p>Chame no WhatsApp e conte o que precisa. Depois alinhamos escopo, prazo e valor, sem compromisso.</p></details>
-<details><summary>Tem suporte depois da entrega?</summary><p>Tem. Ajustes e dúvidas continuam sendo atendidos depois que o projeto vai ao ar.</p></details>
+<details><summary>Atende fora de Divinópolis?</summary><p>Sim. Em Divinópolis e região o atendimento pode ser presencial; no resto do Brasil, é à distância, pelo WhatsApp.</p></details>
 </div></section>
 
 <section id="contato" class="final"><div class="w">
 <div class="mono">// tem um projeto em mente?</div>
 <h2>Vamos construir algo que <span>faça sentido pro seu negócio.</span></h2>
 <p class="lead" style="margin:0 auto">Me chama no WhatsApp e conta o que você precisa. A conversa não custa nada.</p>
-<div class="cta" style="justify-content:center"><a class="btn" href="https://wa.me/5537998620195?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20or%C3%A7ar%20um%20Site%2FApp%20com%20voc%C3%AA">Conversar no WhatsApp ↗</a></div>
+<div class="brief"><div class="mono">// monte sua mensagem</div><label>O que você precisa?<select id="bt"><option>Um site</option><option>Um web app ou sistema</option><option>Um aplicativo para Windows</option><option>Ainda não sei</option></select></label><label>Prazo<select id="bp"><option>sem pressa</option><option>neste mês</option><option>urgente</option></select></label><label>Conte em uma frase<textarea id="bd" rows="3" maxlength="400" placeholder="Ex.: controlar as ordens de serviço da minha oficina"></textarea></label><a class="btn" id="bgo" href="https://wa.me/5537998620195?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20or%C3%A7ar%20um%20Site%2FApp%20com%20voc%C3%AA">Enviar pelo WhatsApp</a></div>
+<div class="cta" style="justify-content:center"><a class="btn o" href="https://wa.me/5537998620195?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20or%C3%A7ar%20um%20Site%2FApp%20com%20voc%C3%AA">Ou chame direto no WhatsApp ↗</a></div>
 <p class="mono" style="margin-top:18px"><a href="mailto:vortixdevstudio@gmail.com">vortixdevstudio@gmail.com</a></p>
 </div></section>
 <section id="legal" class="alt"><div class="w" style="max-width:800px">
 <div class="mono">// informações legais</div>
 <h2>Termos e <span>privacidade.</span></h2>
-<p class="mono">Última atualização: 9 de dezembro de 2026</p>
+<p class="mono">Última atualização: 10 de dezembro de 2026</p>
 <p style="color:var(--muted)">Vortix Studio é o nome comercial de serviços prestados por Miguel Silva Alvarenga, com atendimento em Divinópolis/MG. Contato: <a href="mailto:vortixdevstudio@gmail.com" style="color:var(--cy)">vortixdevstudio@gmail.com</a>.</p>
 <details id="termos"><summary>Termos de uso</summary>
 <p>Ao acessar este site você concorda com estes termos. O conteúdo tem caráter informativo e não constitui proposta comercial: valores, prazos e escopo de cada projeto são definidos em orçamento e contrato próprios.</p>
 <p>Textos, marca, logotipo e elementos visuais da Vortix Studio são protegidos pela Lei nº 9.610/98 e pela Lei nº 9.279/96, e não podem ser copiados ou usados sem autorização por escrito.</p>
-<p>Os números e telas exibidos como demonstração são ilustrativos. A Vortix Studio não se responsabiliza por indisponibilidades temporárias do site nem por conteúdos de sites de terceiros acessados por links, como o WhatsApp.</p>
+<p>Os números do painel de demonstração são ilustrativos, e nas capturas de tela de projetos entregues os dados de clientes são ocultados. A Vortix Studio não se responsabiliza por indisponibilidades temporárias do site nem por conteúdos de sites de terceiros acessados por links, como o WhatsApp.</p>
 <p>Estes termos podem ser atualizados a qualquer momento, e a versão vigente é sempre a publicada nesta página. Fica eleito o foro da comarca de Divinópolis/MG para resolver qualquer questão relacionada a eles.</p></details>
 <details id="privacidade"><summary>Política de privacidade (LGPD)</summary>
-<p>Esta política segue a Lei Geral de Proteção de Dados (Lei nº 13.709/2018). O site não tem formulários nem cadastro: os únicos dados pessoais tratados são os que você envia ao entrar em contato pelo WhatsApp, como nome, telefone e a descrição do seu projeto.</p>
+<p>Esta política segue a Lei Geral de Proteção de Dados (Lei nº 13.709/2018). O site não tem cadastro, e o campo de briefing do contato só monta a mensagem no seu navegador, sem enviá-la a nós: os únicos dados pessoais tratados são os que você envia ao entrar em contato pelo WhatsApp, como nome, telefone e a descrição do seu projeto.</p>
 <p>Esses dados são usados só para responder seu contato, preparar orçamento e executar o serviço contratado, com base no legítimo interesse e na execução de contrato. Não vendemos nem compartilhamos seus dados com terceiros, exceto quando exigido por lei.</p>
 <p>As conversas pelo WhatsApp também estão sujeitas à política de privacidade do próprio WhatsApp (Meta). Os dados ficam guardados enquanto forem necessários para o atendimento ou pelo prazo exigido por lei.</p>
 <p>Você pode pedir a qualquer momento acesso, correção ou exclusão dos seus dados, ou tirar dúvidas sobre esta política, pelo e-mail <a href="mailto:vortixdevstudio@gmail.com" style="color:var(--cy)">vortixdevstudio@gmail.com</a>.</p></details>
 <details id="cookies"><summary>Cookies</summary>
-<p>Este site não usa cookies de rastreamento, publicidade nem ferramentas de análise. As fontes são carregadas do Google Fonts, que pode registrar dados técnicos de acesso, como o endereço IP, conforme a política do Google.</p></details>
+<p>Este site não usa cookies de rastreamento, publicidade nem ferramentas de análise. Se você escolher o tema claro ou escuro, essa preferência fica guardada só no seu navegador. As fontes são carregadas do Google Fonts, que pode registrar dados técnicos de acesso, como o endereço IP, conforme a política do Google.</p></details>
 <details id="servicos-contratados"><summary>Condições dos serviços</summary>
 <p>Cada projeto tem orçamento com escopo, prazo, valor e forma de pagamento definidos antes do início. Alterações fora do escopo combinado são orçadas à parte.</p>
-<p>O suporte pós-entrega cobre correções de falhas no que foi entregue, no prazo informado no orçamento. Novas funcionalidades, hospedagem, domínio e serviços de terceiros são combinados separadamente.</p></details>
+<p>Os projetos começam em R$ 800, e o valor final é definido no orçamento. O plano mensal, de R$ 400 por mês, inclui hospedagem, domínio e suporte 24h para correções de falhas e dúvidas sobre o que foi entregue. Novas funcionalidades e serviços de terceiros são combinados separadamente.</p></details>
 </div></section>
 </main>
 
@@ -279,6 +160,7 @@ nav .btn,nav .logo{white-space:nowrap;flex:none}
 </div>
 <div class="copy"><span>© 2026 Vortix Studio · Miguel Silva Alvarenga · vortixdevstudio@gmail.com. Todos os direitos reservados.</span><span class="mono">// feito com código, não com template</span></div>
 </div></footer>
+<div id="pal" hidden role="dialog" aria-modal="true" aria-label="Paleta de comandos"><div class="pb"><input id="pi" type="text" placeholder="Digite um comando…" aria-label="Comando" autocomplete="off"><ul id="pl" role="listbox" aria-label="Comandos"></ul></div></div>
 <a class="zap" href="https://wa.me/5537998620195?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20or%C3%A7ar%20um%20Site%2FApp%20com%20voc%C3%AA" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>WhatsApp</span></a>
 <script src="app.js"></script>
 </body>

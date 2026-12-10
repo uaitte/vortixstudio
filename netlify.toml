@@ -47,3 +47,20 @@
   to = "/404"
   status = 404
   force = true
+
+# Cache curto para CSS e JS (arquivos sem hash no nome) e longo para imagens.
+[[headers]]
+  for = "/styles.css"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+    Cross-Origin-Resource-Policy = "same-origin"
+
+[[headers]]
+  for = "/app.js"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+
+[[headers]]
+  for = "/*.jpg"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
